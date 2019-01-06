@@ -12,8 +12,8 @@ Try to login:
 
 ```
     {
-        "username":"paco",
-        "password":"paco"
+        "username":"tango",
+        "password":"t4ng0"
     }
 ```
 This will give as response the Authorization Token among other info
@@ -41,10 +41,10 @@ Register a new user. The account's status is setted to 'active' by default. It c
 
 ```
     {
-        "username":"luis",
-        "name":"luis",
-        "password":"luis",
-        "email":"luis@luis.com",
+        "username":"tango",
+        "name":"tango",
+        "password":"t4ng0",
+        "email":"tango@tango.com",
         "role":"admin"
     }
 ```
@@ -75,9 +75,9 @@ Update the info about this user. Here you can change the account status (is sett
 ```
     {
         "status":"cancelled",
-        "password":"luis",
+        "password":"tango",
         "role":"customer",
-        "email":"luis_new@luis_new.com"
+        "email":"tango@tango.com"
     }
 ```
 

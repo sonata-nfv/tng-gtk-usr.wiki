@@ -5,4 +5,4 @@ We are using the Ruby and Sinatra for the development of this component, and its
 For your convenience, this page is just the entry point to the remaining usage documentation pages.
 
 * [Users Operations](users)
-* [Endpoints Operations](endpoints)
+* [Permissions Operations](permissions)
