@@ -6,3 +6,4 @@ For your convenience, this page is just the entry point to the remaining usage d
 
 * [Users Operations](users)
 * [Permissions Operations](permissions)
+* [Roles Operations](roles)

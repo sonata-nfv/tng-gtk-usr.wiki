@@ -21,6 +21,18 @@ Register a new endpoint
     }
 ```
 
+* DELETE
+
+Delete from the permissions table. You need to pass all the info, like this:
+
+```
+    {
+        "role":"customer",
+        "endpoint":"services",
+        "verbs":"get,post"
+    }
+```
+
 ## tng-gtk-usr/endpoints/:username
 
 * GET
